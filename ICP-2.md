@@ -4,7 +4,7 @@ The weather.html file includes the ng-app "weather", ng-controller "weatherctrl"
 I for the most part kept these, but heavily modified the getWeather() function which began with making it more general.
 To do this I created text input fields to take the state code and the city name.  Additionally, I modified the getWeather() function to take a state and city, i.e. getWeather(state, city).
 The state and city are then passed to the $http.get() request url.
-2
+![Changes Highlighted](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/2.png)
 After testing that this worked I removed some of the unnecessary console.log()s and the css, as neither contributed to the function of the page.
 
 
@@ -12,24 +12,24 @@ The next step was to get forecast instead of (or as I eventually decided, in add
 The Weather Underground api also provides an 'hourly' forecast when 'hourly' is replaced with 'conditions' in the url for the $http.get() request.
 However this also changes the 'object' returned by the $http.get() request.
 To keep up with that I went to the url "http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas%20City.json" in my browser to see the structure of the new object.
-3
+![api object](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/2.png)
 From this I gathered that to retrieve the temperature from the new object I should set temp = data.hourly_forecast.temp.english;.
 After updating the data paths, the url, and a bit of housekeeping with variable names, the code looked like this:
-4
+![updated code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/4.png)
 However this did not work!  As you can see below in the console log, the data paths were wrong because hourly_forecast is an array! (I had been wondering how I was going to get the separate hours called for in the assignment)
 Hence the proper data path for temp should have been data.hourly_forecast[0].temp.english;. (Very glad I didn't take out all the console.log()s so that the data was available).
-5
+![Testing with Console](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/5.png)
 After updating he data paths again the code ran and provided the forcast for the next hour!  
 
 
 The next step is to get the first 5 entries in the array.  To do this I needed to make the forecast and forecastIcon variables into arrays to accept the data.
 Then I created a while loop to populate the forecast and forecastIcon arrays.  Finally using ng-repeat and $index I set up the div to print out the hourly forecasts and forcast Icons.
 This is what the code looked like:
-6
+![newly updated code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/6.png)
 
 
 Finally after seeing this in action, I decided that for the usefulness of the page I wanted to see the current weather as well as information about the times of the upcomming forecasts.
 Below is the final code:
-7
+![final code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/7.png)
 And lastly a screen shot of the applicaiton running:
-8
+![running ap](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/8.png)
