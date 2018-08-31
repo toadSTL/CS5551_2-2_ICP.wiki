@@ -12,7 +12,7 @@ The next step was to get forecast instead of (or as I eventually decided, in add
 The Weather Underground api also provides an 'hourly' forecast when 'hourly' is replaced with 'conditions' in the url for the $http.get() request.
 However this also changes the 'object' returned by the $http.get() request.
 To keep up with that I went to the url "http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas%20City.json" in my browser to see the structure of the new object.
-![api object](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/2.png)
+![api object](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/3.png)
 From this I gathered that to retrieve the temperature from the new object I should set temp = data.hourly_forecast.temp.english;.
 After updating the data paths, the url, and a bit of housekeeping with variable names, the code looked like this:
 ![updated code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/4.png)
