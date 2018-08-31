@@ -33,3 +33,5 @@ Below is the final code:
 ![final code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/7.png)
 And lastly a screen shot of the applicaiton running:
 ![running ap](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/8.png)
+
+Muhammed Ali's ICP wiki https://github.com/macgenius27/CS551_team_ICP/wiki/ICP_ASSIGMENT-2
