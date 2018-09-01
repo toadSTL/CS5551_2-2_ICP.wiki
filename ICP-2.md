@@ -1,3 +1,8 @@
+Team Details:  Gregory Brown (me) and Muhammad Ali worked together on this ICP assignment.  We are both members of team 2 along with David Oh and Pravalhika Kampally.
+
+Objective:  To create a single page application which takes State Code and City Name and returns the weather forecast for that City for the next 5 hours.
+
+Approach:
 I began by modifying existing weather.html page provided in the tutorial II source code.
 The weather.html file includes the ng-app "weather", ng-controller "weatherctrl", and the function getWeather() which is called when the button is clicked.
 ![weather.html](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/1.png)
@@ -33,5 +38,13 @@ Below is the final code:
 ![final code](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/7.png)
 And lastly a screen shot of the applicaiton running:
 ![running ap](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/8.png)
+
+Input: MO, Kansas City
+Output: 
+
+Conclusion:  During the tutorial for this in class programming assignment we learned about HTML5; differences between local storage, cookies, and cache; CSS; CSS3; Bootstrap, JS Lint; Javascript; Angularjs; and AJAX.  For me much of the information about javascript/angularjs was new and very helpful in completing the assignment.  This assignment was very useful for learning about passing variable to js functions, retrieving data via $htttp.get() requests,  and for learning javascript in general. 
+
+References: http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state%20code/cityname.json
+& ICP tutorial II ppt
 
 Muhammed Ali's ICP wiki https://github.com/macgenius27/CS551_team_ICP/wiki/ICP_ASSIGMENT-2
