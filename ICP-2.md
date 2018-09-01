@@ -40,7 +40,13 @@ And lastly a screen shot of the applicaiton running:
 ![running ap](https://raw.githubusercontent.com/toadSTL/CS5551_2-2_ICP/master/ICP-2/WikiImages/8.png)
 
 Input: MO, Kansas City
-Output: 
+Output: (shown above) Kansas City, Mo it is 75 F and Mostly Cloudy
+Las Update on August 31, 11:10 AM CDT
+Forecast for Kansas City at 12:00 pm is 79.3 F and Mostly Cloudy
+Forecast for Kansas City at 1:00 pm is 83.3 F and Partly Cloudy
+Forecast for Kansas City at 2:00 pm is 86.2 F and Partly Cloudy
+Forecast for Kansas City at 3:00 pm is 90.4 F and Clear
+Forecast for Kansas City at 4:00 pm is 90.7 F and Clear
 
 Conclusion:  During the tutorial for this in class programming assignment we learned about HTML5; differences between local storage, cookies, and cache; CSS; CSS3; Bootstrap, JS Lint; Javascript; Angularjs; and AJAX.  For me much of the information about javascript/angularjs was new and very helpful in completing the assignment.  This assignment was very useful for learning about passing variable to js functions, retrieving data via $htttp.get() requests,  and for learning javascript in general. 
 
