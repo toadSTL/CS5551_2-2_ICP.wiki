@@ -8,8 +8,8 @@ Create a client-side mashup which allows users to input a food item and receive 
 
 ### Approach ###
 <source lang="javascript">
-<body>
-        <div ng-app="nutrtionModule" ng-controller="nutritionController">
+`<body>`
+        `<div ng-app="nutrtionModule" ng-controller="nutritionController">`
 </source>
 
 
