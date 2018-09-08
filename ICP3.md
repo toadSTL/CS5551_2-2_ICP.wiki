@@ -19,6 +19,8 @@ Create a client-side mashup which allows users to input a food item and receive 
 
 ### Approach ###
 
+Working from the examples provided in Tutorial-III source code and from experience with past tutorials we create an app, a controller, and functions which are called by the user and incorporate the users input through a button and text field respectively.  This is very similar to the ICP2.
+
 ### Input ###
 
 Generally any food can be given as an input.  I used the following as examples:
@@ -77,7 +79,7 @@ As we can see below the page presented to the user is an html page which uses an
     </body>
 </html>
 ```
-These functions are defined in nutrition.js.  getNutrition() performs $http.get() request to get the data from the NutritionIX API, passing food as the searched variable.  The data object which is returned, provides 1 hit at index 0 and the 'fields' under that hit are the data.  We append unit labels to the data and pass to variables calories and servingWt.  As we can see above these variables are displayed int the '<div>'s after the '<div>' containing the <form>.
+These functions are defined in nutrition.js.  getNutrition() performs $http.get() request to get the data from the NutritionIX API, passing food as the searched variable.  The data object which is returned, provides 1 hit at index 0 and the 'fields' under that hit are the data.  We append unit labels to the data and pass to variables calories and servingWt.  As we can see above these variables are displayed int the \<div>s after the \<div> containing the <form>.
 
 ```javascript
 var app = angular.module( 'nutrtionModule',[]);
