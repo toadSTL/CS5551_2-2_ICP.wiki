@@ -14,7 +14,7 @@ Links:
 
 [Greg's Video](https://youtu.be/Epmo6jNVXk4)
 
-[Muhammad's Wiki](https://github.com/macgenius27/CS551_team_ICP/wiki)
+[Muhammad's Wiki](https://github.com/macgenius27/CS551_team_ICP/wiki/ICP_ASSIGMENT-4)
 
 ### Objective ###
 
